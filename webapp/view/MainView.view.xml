@@ -1,0 +1,61 @@
+<mvc:View 
+xmlns:mvc="sap.ui.core.mvc" 
+xmlns="sap.m" 
+xmlns:f="sap.ui.layout.form"
+xmlns:core="sap.ui.core"
+controllerName="day1exercise1.controller.MainView">
+<Page id="page" title="{i18n>title}">
+   
+    <VBox id="exerciseVBox" class="sapUiSmallMargin">
+        <f:SimpleForm
+            id="surveyForm"
+            editable="true"
+            layout="ResponsiveGridLayout"> 
+
+            <Label id="nameLabel" text="Name"/>
+            <Input id="nameInput"/>
+
+            <Label id="streetLabel" text="Street / No"/>
+            <HBox id="streetHBox">
+                <Input id="streetInput"/>
+                <Input id="numberInput" width="70%" class="sapUiSmallMarginBegin"/>
+            </HBox>
+
+            <Label id="zipLabel" text="ZIP Code / City"/>
+            <HBox id="zipHBox1">
+                <Input id="zipInput" width="50%"/>
+                <Input id="cityInput" class="sapUiSmallMarginBegin"/>
+            </HBox>
+
+            <Label id="countryLabel" text="Country"/>
+            <Select id="countrySelect">
+                <core:Item id="englandItem" key="UK" text="England"/>
+                <core:Item id="germanyItem" key="DE" text="Germany"/>
+                <core:Item id="usaItem" key="US" text="USA"/>
+                <core:Item id="phItem" key="PH" text="Philippines"/>
+            </Select>
+
+        </f:SimpleForm> 
+
+        <!-- Buttons -->
+        <HBox id="btnHBox"
+            justifyContent="End"
+            class="sapUiSmallMarginTop">
+
+            <Button id="saveButton"
+                text="Save"
+                type="Success"
+                press="onSave"/>
+
+            <Button id="clearButton"
+                text="Clear"
+                type="Reject"
+                class="sapUiSmallMarginBegin"
+                press="onClear"/>
+        </HBox>
+    </VBox>
+
+
+
+</Page>
+</mvc:View>
